@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngày hội Giọt Hồng – Đăng ký hiến máu</title>
+  </head>
+  <body>
+    <h1>Đăng ký hiến máu ngày hội Giọt Hồng</h1>
+    <p>Đoàn khoa gọi điện xác nhận giờ hiến cho từng bạn trước một ngày.</p>
+    <form action="/hien-mau" method="post">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required>
+      </p>
+      <p>
+        <label for="email">Thư điện tử</label>
+        <input type="email" id="email" name="email">
+      </p>
+      <p>
+        <label for="so-dien-thoai">Số điện thoại</label>
+        <input type="tel" id="so-dien-thoai" name="so_dien_thoai"
+               pattern="0[0-9]{9}" required>
+      </p>
+      <p>
+        <label for="can-nang">Cân nặng (kg)</label>
+        <input type="number" id="can-nang" name="can_nang"
+               min="45" max="120" required>
+      </p>
+      <p>
+        <label for="ngay-hien">Ngày muốn hiến</label>
+        <input type="date" id="ngay-hien" name="ngay_hien" required>
+      </p>
+      <button type="submit">Gửi đăng ký</button>
+    </form>
+  </body>
+</html>
